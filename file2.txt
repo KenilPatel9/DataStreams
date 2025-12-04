@@ -1,0 +1,3 @@
+Java is a popular programming language used worldwide.
+Many developers enjoy learning Java for backend development.
+Object oriented programming in Java allows reusable code.
